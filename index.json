@@ -1,11 +1,4 @@
 {
   "currentUrl": "current.json",
-  "packs": [
-    {
-      "id": "pack1",
-      "name": "1.21.10我的世界派对2",
-      "version": "1.0",
-      "manifest": "packs/pack1/manifest.json"
-    }
-  ]
+  "packs": []
 }
