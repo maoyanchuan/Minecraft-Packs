@@ -6,6 +6,12 @@
       "name": "1.21.10我的世界派对2",
       "version": "1.0",
       "manifest": "packs/party2/revisions/2/manifest.json"
+    },
+    {
+      "id": "pack1",
+      "name": "1.21.10我的世界派对2",
+      "version": "1.0",
+      "manifest": "packs/pack1/manifest.json"
     }
   ]
 }
