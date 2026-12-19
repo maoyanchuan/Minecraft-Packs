@@ -1,0 +1,21 @@
+{
+  "id": "party2",
+  "version": "1.0",
+  "minecraft": "1.21.10",
+  "mods": [],
+  "files": [
+    {
+      "path": "resourcepacks/我的世界派对2 资源包（联璧汉化 1.03）.zip",
+      "url": "https://github.com/maoyanchuan/Minecraft-Packs/releases/download/party2-resources-1.03/party2-zh-1.03.zip",
+      "size": 113178103,
+      "sha256": "a27b8dfbfcd43c8eb808b5c3da1579968cba2398eb51f67ad9c617776d34d894"
+    },
+    {
+      "path": "options.txt",
+      "url": "files/options.txt",
+      "size": 195,
+      "sha256": "5044d1d7a0e12cc24021813c04171d52dd306ea3b5822b729c51fb1fa07b31b4",
+      "policy": "missing"
+    }
+  ]
+}

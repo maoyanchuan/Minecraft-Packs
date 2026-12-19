@@ -1,0 +1,3 @@
+version:4556
+resourcePacks:["vanilla","file/我的世界派对2 资源包（联璧汉化 1.03）.zip"]
+incompatibleResourcePacks:["file/我的世界派对2 资源包（联璧汉化 1.03）.zip"]
