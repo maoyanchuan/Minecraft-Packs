@@ -1,0 +1,39 @@
+{
+  "id": "pack3",
+  "version": "1.0",
+  "minecraft": "1.21.10",
+  "files": [
+    {
+      "path": "resourcepacks/我的世界派对2 资源包（联璧汉化 1.03）.zip",
+      "size": 113178103,
+      "sha256": "a27b8dfbfcd43c8eb808b5c3da1579968cba2398eb51f67ad9c617776d34d894",
+      "policy": "always",
+      "parts": [
+        "pack3-assets-01",
+        "pack3-assets-02"
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "pack3-assets-01",
+      "size": 79612014,
+      "sha256": "e9ffe69a7519a53989534d8ddb406f765ff4d639c8fd903761a564560217fe0a",
+      "url": "https://wwaue.lanzouv.com/i4k7L4kajpba",
+      "mirrors": [
+        "https://github.com/maoyanchuan/Minecraft-Packs/releases/download/friends-pack3-5d990b0ff9d35a33/pack3-assets-01.zip"
+      ],
+      "lanzouCode": "dykq"
+    },
+    {
+      "id": "pack3-assets-02",
+      "size": 33575677,
+      "sha256": "72e0cf01f56987eafbd740edaf2ee02da85f018ce80a366a48971f55587ef60c",
+      "url": "https://wwaue.lanzouv.com/iQtQ74kajpkj",
+      "mirrors": [
+        "https://github.com/maoyanchuan/Minecraft-Packs/releases/download/friends-pack3-5d990b0ff9d35a33/pack3-assets-02.zip"
+      ],
+      "lanzouCode": "d34f"
+    }
+  ]
+}
