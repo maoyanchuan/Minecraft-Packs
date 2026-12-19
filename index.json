@@ -5,7 +5,7 @@
       "id": "party2",
       "name": "1.21.10我的世界派对2",
       "version": "1.0",
-      "manifest": "packs/party2/manifest.json"
+      "manifest": "packs/party2/revisions/2/manifest.json"
     }
   ]
 }
